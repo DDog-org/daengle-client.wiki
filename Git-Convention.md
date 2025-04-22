@@ -20,7 +20,7 @@
 
 - 제목: `[Bug/groomer] 버그 제목`
 - 본문
-   ```json
+   ```markdown
    ## 어떤 문제인가요?
    - 로그인 과정에서 토큰이 재발급되지 않습니다.
     
@@ -38,7 +38,7 @@
    - 하위이슈인 경우 `[Feature/deangle] 기능 제목`
 - 본문
     
-    ```json
+    ```markdown
     ## 어떤 기능인가요?
     - 로그인 기능이 필요합니다.
     
@@ -61,7 +61,7 @@
     - key: Feature / Fix / Hotfix / Refactor / Design / Style / Chore | **Story** | **Task**
 - 본문
     
-    ```json
+    ```markdown
     ## 📝 관련 문서 레퍼런스
        ```
        - [Slack] : 
