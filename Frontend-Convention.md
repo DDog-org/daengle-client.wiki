@@ -1,5 +1,3 @@
-<br />
-
 # Daengle Frontend Convention 👩🏻‍🎤
 
 ### Coding Convention
